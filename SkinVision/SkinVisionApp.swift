@@ -9,9 +9,14 @@ import SwiftUI
 
 @main
 struct SkinVisionApp: App {
+    @StateObject private var scanVM = ScanViewModel()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationStack {
+                HomeView()
+                    .environmentObject(scanVM)
+            }
         }
     }
 }

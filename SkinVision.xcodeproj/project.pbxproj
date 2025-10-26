@@ -10,9 +10,22 @@
 		F6DA1FD62EACFB9700959E33 /* SkinVision.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SkinVision.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F6DA20022EAD044D00959E33 /* Exceptions for "SkinVision" folder in "SkinVision" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F6DA1FD52EACFB9700959E33 /* SkinVision */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F6DA1FD82EACFB9700959E33 /* SkinVision */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F6DA20022EAD044D00959E33 /* Exceptions for "SkinVision" folder in "SkinVision" target */,
+			);
 			path = SkinVision;
 			sourceTree = "<group>";
 		};
@@ -256,6 +269,9 @@
 				DEVELOPMENT_TEAM = LWVBT323AX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SkinVision/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Ilova kameradan teri tasvirini olish uchun foydalanadi.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Ilova suratlarni saqlash uchun galereyaga ruxsat soʻraydi.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +304,9 @@
 				DEVELOPMENT_TEAM = LWVBT323AX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SkinVision/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Ilova kameradan teri tasvirini olish uchun foydalanadi.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Ilova suratlarni saqlash uchun galereyaga ruxsat soʻraydi.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
